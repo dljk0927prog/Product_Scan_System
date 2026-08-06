@@ -152,7 +152,7 @@ Change defaults in `config/app.php` if needed.
 
 ## 🎬 Demo Video
 
-Demo video coming soon.
+👉 **[Watch Demo Video](https://drive.google.com/file/d/1bOxV4VKkIp11tjNbQX1OwvLLYOCHhrQ_/view?usp=sharing)**
 
 ---
 
@@ -160,6 +160,7 @@ Demo video coming soon.
 
 | Resource | Link |
 |---|---|
+| 🎬 Demo Video | [Watch](https://drive.google.com/file/d/1bOxV4VKkIp11tjNbQX1OwvLLYOCHhrQ_/view?usp=sharing) |
 | 💻 Local (XAMPP) | `http://localhost/Product_Scan_System/` |
 | 📦 GitHub Repository | [dljk0927prog/Product_Scan_System](https://github.com/dljk0927prog/Product_Scan_System) |
 
